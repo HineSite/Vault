@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vault>
+   <sets>
+      <set>
+         <name>SetA</name>
+         <encryption>AES</encryption>
+         <keyLength>32</keyLength>
+         <salt>RandomSalt</salt>
+         <iv>RandomVector</iv>
+         <iterations>15000</iterations>
+
+         <records>
+            <record>
+               <description>Description</description>
+               <site>URL</site>
+               <email>Description</email>
+               <username>Description</username>
+               <password>Description</password>
+               <notes>
+                  <![CDATA[
+						   This is a note.
+					   ]]>
+               </notes>
+
+               <securityQuestions>
+                  <securityQuestion>
+                     <question>How many dogs does it take to screw in a light bulb?</question>
+                     <answer>Dogs can't screw in a light bulb.</answer>
+                  </securityQuestion>
+               </securityQuestions>
+            </record>
+         </records>
+      </set>
+   </sets>
+</vault>
